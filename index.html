@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FindHouse - Find Your Next Home Directly From Owners</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="container">
+        <div class="nav-content">
+          <div class="logo">
+            <span class="logo-find">Find</span
+            ><span class="logo-house">House</span>
+          </div>
+          <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#listings">Listings</a></li>
+            <li><a href="#about">About FindHouse</a></li>
+            <li><a href="#blog">Blog</a></li>
+          </ul>
+          <div class="nav-actions">
+            <button class="search-btn"><i class="fas fa-search"></i></button>
+            <button class="login-btn">Login / Register</button>
+            <button class="submit-btn">Submit Property</button>
+          </div>
+          <button class="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container">
+        <div class="hero-content">
+          <h1>Find Your Next Home<br />Directly From Owners</h1>
+          <p>Explore thousands of rental properties across Nigeria</p>
+
+          <!-- Search Form -->
+          <div class="search-form">
+            <div class="search-tabs">
+              <button class="tab-btn active">All Types</button>
+              <button class="tab-btn">Any Type</button>
+              <button class="tab-btn">Any Price</button>
+            </div>
+            <div class="search-inputs">
+              <div class="input-group">
+                <i class="fas fa-map-marker-alt"></i>
+                <input type="text" placeholder="Location" />
+              </div>
+              <div class="input-group">
+                <i class="fas fa-home"></i>
+                <select>
+                  <option>Property Type</option>
+                  <option>Apartment</option>
+                  <option>House</option>
+                  <option>Villa</option>
+                </select>
+              </div>
+              <div class="input-group">
+                <i class="fas fa-dollar-sign"></i>
+                <select>
+                  <option>Price Range</option>
+                  <option>$0 - $500</option>
+                  <option>$500 - $1000</option>
+                  <option>$1000+</option>
+                </select>
+              </div>
+              <button class="search-submit-btn">Search</button>
+            </div>
+          </div>
+
+          <!-- Quick Stats -->
+          <div class="stats-cards">
+            <div class="stat-card">
+              <div class="stat-number">12,400+</div>
+              <div class="stat-label">Properties</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">8,200+</div>
+              <div class="stat-label">Owners</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">4,100+</div>
+              <div class="stat-label">Cities</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">2,300+</div>
+              <div class="stat-label">Agents</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recent Properties -->
+    <section class="recent-properties">
+      <div class="container">
+        <div class="section-header">
+          <h2>Recent Properties</h2>
+          <p>Looking for fresh property options? or our platform.</p>
+        </div>
+
+        <div class="properties-grid">
+          <div class="property-card">
+            <div class="property-image">
+              <img
+                src="https://images.unsplash.com/photo-1502672260066-6bc176c98354?w=400"
+                alt="Property"
+              />
+              <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+              <span class="property-badge">Featured</span>
+            </div>
+            <div class="property-info">
+              <div class="property-price">₦45,000,000</div>
+              <h3 class="property-title">1 Bedroom</h3>
+              <p class="property-location">
+                <i class="fas fa-map-marker-alt"></i> Lekki Phase 1
+              </p>
+              <div class="property-features">
+                <span><i class="fas fa-bed"></i> 1 Bed</span>
+                <span><i class="fas fa-bath"></i> 1 Bath</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="property-card">
+            <div class="property-image">
+              <img
+                src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=400"
+                alt="Property"
+              />
+              <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+            </div>
+            <div class="property-info">
+              <div class="property-price">₦60,000,000</div>
+              <h3 class="property-title">2 Bedroom</h3>
+              <p class="property-location">
+                <i class="fas fa-map-marker-alt"></i> Ikoyi
+              </p>
+              <div class="property-features">
+                <span><i class="fas fa-bed"></i> 2 Bed</span>
+                <span><i class="fas fa-bath"></i> 2 Bath</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="property-card">
+            <div class="property-image">
+              <img
+                src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400"
+                alt="Property"
+              />
+              <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+            </div>
+            <div class="property-info">
+              <div class="property-price">₦125,000,000</div>
+              <h3 class="property-title">3 Bedrooms</h3>
+              <p class="property-location">
+                <i class="fas fa-map-marker-alt"></i> Victoria Island
+              </p>
+              <div class="property-features">
+                <span><i class="fas fa-bed"></i> 3 Bed</span>
+                <span><i class="fas fa-bath"></i> 2 Bath</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="property-card">
+            <div class="property-image">
+              <img
+                src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=400"
+                alt="Property"
+              />
+              <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+              <span class="property-badge">Featured</span>
+            </div>
+            <div class="property-info">
+              <div class="property-price">₦200,000,000</div>
+              <h3 class="property-title">4 Bedrooms</h3>
+              <p class="property-location">
+                <i class="fas fa-map-marker-alt"></i> Banana Island
+              </p>
+              <div class="property-features">
+                <span><i class="fas fa-bed"></i> 4 Bed</span>
+                <span><i class="fas fa-bath"></i> 3 Bath</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="property-card">
+            <div class="property-image">
+              <img
+                src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=400"
+                alt="Property"
+              />
+              <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+            </div>
+            <div class="property-info">
+              <div class="property-price">₦35,000,000</div>
+              <h3 class="property-title">1 Bdrm Flat Flatiron</h3>
+              <p class="property-location">
+                <i class="fas fa-map-marker-alt"></i> Surulere
+              </p>
+              <div class="property-features">
+                <span><i class="fas fa-bed"></i> 1 Bed</span>
+                <span><i class="fas fa-bath"></i> 1 Bath</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="property-card">
+            <div class="property-image">
+              <img
+                src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400"
+                alt="Property"
+              />
+              <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+            </div>
+            <div class="property-info">
+              <div class="property-price">₦80,000,000</div>
+              <h3 class="property-title">2 Bedroom Flat</h3>
+              <p class="property-location">
+                <i class="fas fa-map-marker-alt"></i> Maryland
+              </p>
+              <div class="property-features">
+                <span><i class="fas fa-bed"></i> 2 Bed</span>
+                <span><i class="fas fa-bath"></i> 2 Bath</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="view-all-container">
+          <button class="view-all-btn">
+            View All Properties <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+      <div class="container">
+        <div class="section-header">
+          <h2>How FindHouse Works</h2>
+          <p>
+            Finding and renting your dream home has never been easier thanks
+            to<br />FindHouse! Say goodbye to the frustration of house hunting
+            and say hello to a<br />simpler, more efficient way to find the
+            perfect rental property.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-icon">
+              <i class="fas fa-search-location"></i>
+            </div>
+            <h3>Search Properties</h3>
+            <p>
+              Search for your dream property from thousands of listings posted
+              by property owners, managers and agents directly to our platform.
+            </p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-icon">
+              <i class="fas fa-hand-pointer"></i>
+            </div>
+            <h3>Select Property</h3>
+            <p>
+              We connect you directly with property owners, Browse through
+              photos, videos and detailed property descriptions to find the best
+              home for you.
+            </p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-icon">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <h3>Purchase or Rent</h3>
+            <p>
+              Properties posted on our platform are offered by both owners and
+              real estate professionals. FindHouse simplifies property
+              transactions and makes finding your dream home.
+            </p>
+          </div>
+        </div>
+
+        <div class="cta-container">
+          <button class="cta-btn">
+            Learn More About Our Process <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Properties -->
+    <section class="featured-properties">
+      <div class="container">
+        <div class="section-header">
+          <h2>Featured Properties</h2>
+          <p>
+            Browse all of FindHouse properties for affordable properties
+            directly from owners.
+          </p>
+        </div>
+
+        <div class="featured-grid">
+          <div class="featured-card">
+            <div class="featured-image">
+              <img
+                src="https://images.unsplash.com/photo-1502672260066-6bc176c98354?w=400"
+                alt="Featured Property"
+              />
+              <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+            </div>
+            <div class="featured-info">
+              <h3>3 Bedroom Apartment in...</h3>
+              <p class="featured-location">Ikeja, Lagos</p>
+              <div class="featured-price">
+                <span class="price">₦85,000,000</span>
+                <span class="features">3 Bed • 2 Bath</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="featured-card">
+            <div class="featured-image">
+              <img
+                src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=400"
+                alt="Featured Property"
+              />
+              <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+            </div>
+            <div class="featured-info">
+              <h3>Luxury 4 Bedroom Villa in...</h3>
+              <p class="featured-location">Lekki, Lagos</p>
+              <div class="featured-price">
+                <span class="price">₦250,000,000</span>
+                <span class="features">4 Bed • 4 Bath</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="featured-card">
+            <div class="featured-image">
+              <img
+                src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=400"
+                alt="Featured Property"
+              />
+              <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+            </div>
+            <div class="featured-info">
+              <h3>Modern Studio Apartment...</h3>
+              <p class="featured-location">Yaba, Lagos</p>
+              <div class="featured-price">
+                <span class="price">₦35,000,000</span>
+                <span class="features">1 Bed • 1 Bath</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="featured-card">
+            <div class="featured-image">
+              <img
+                src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400"
+                alt="Featured Property"
+              />
+              <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+            </div>
+            <div class="featured-info">
+              <h3>Spacious 5 Bedroom Dupl...</h3>
+              <p class="featured-location">Victoria Island, Lagos</p>
+              <div class="featured-price">
+                <span class="price">₦180,000,000</span>
+                <span class="features">5 Bed • 4 Bath</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="view-all-container">
+          <button class="view-properties-btn">View All Properties</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rent in Nigeria Section -->
+    <section class="rent-nigeria">
+      <div class="container">
+        <div class="rent-content">
+          <div class="rent-text">
+            <h2>The Smarter Way to Rent in Nigeria</h2>
+            <p>
+              FindHouse empowers you to make smart choices about where to live
+              by connecting you directly with property owners. No middle men, no
+              hassle, and absolutely no fees. Say hello to a stress-free house
+              hunting experience.
+            </p>
+
+            <ul class="rent-features">
+              <li>
+                <i class="fas fa-check-circle"></i> Find 10,000+ properties with
+                direct links
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Direct communication with
+                property owners
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Real-time listing with
+                updated information
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> You are assured of
+                secured...
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Support throughout your
+                renting journey
+              </li>
+            </ul>
+
+            <button class="learn-more-btn">Find A Home Now</button>
+          </div>
+
+          <div class="rent-image">
+            <img
+              src="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?w=600"
+              alt="Modern Living Room"
+            />
+            <div class="image-badge">
+              <p>Simple. Secure.<br />Direct from Owners</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <h2>What Our Users Say</h2>
+          <p>
+            FindHouse has helped thousands of renters find their dream homes.<br />See
+            for yourself by reading what our users are saying through the
+            FindHouse.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>
+              "FindHouse made finding my dream house so easy! I was able to
+              connect directly with the owner and get all my questions answered
+              right away. The process was straightforward and I felt supported."
+            </p>
+            <div class="testimonial-author">
+              <img src="https://i.pravatar.cc/150?img=1" alt="User" />
+              <div>
+                <h4>Adebayo John</h4>
+                <p>Lagos, Nigeria</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>
+              "As someone new to FindHouse as well as a first-time renter, I
+              found FindHouse incredibly easy to use. The listings were detailed
+              and I was connected with a really good landlord within a day."
+            </p>
+            <div class="testimonial-author">
+              <img src="https://i.pravatar.cc/150?img=5" alt="User" />
+              <div>
+                <h4>Chiamaka Nwosu</h4>
+                <p>Abuja, Nigeria</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>
+              "The platform made it easy to find the perfect property. The level
+              of detail in each listing was great and even helped make my
+              decision easier. And when I connected with the owner, it felt
+              great."
+            </p>
+            <div class="testimonial-author">
+              <img src="https://i.pravatar.cc/150?img=8" alt="User" />
+              <div>
+                <h4>Emmanuel Okon</h4>
+                <p>Port Harcourt, Nigeria</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-content">
+          <h2>Ready to Transform Your Rental Experience?</h2>
+          <p>
+            Join the thousands of renters who have already found their dream
+            homes through FindHouse. Start your journey today and say goodbye to
+            the rental struggle. From over 10,000+ properties across the
+            country, get your choice find your home.
+          </p>
+          <div class="cta-buttons">
+            <button class="cta-primary">Browse Properties</button>
+            <button class="cta-secondary">List Your Property</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <div class="footer-logo">
+              <span class="logo-find">Find</span
+              ><span class="logo-house">House</span>
+            </div>
+            <p>
+              FindHouse is the smarter way to rent in Nigeria. We're dedicated
+              to making it easier for everyone to find their dream homes.
+            </p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Listings</a></li>
+              <li><a href="#">About FindHouse</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Resources</h3>
+            <ul>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Help Center</a></li>
+              <li><a href="#">FAQs</a></li>
+              <li><a href="#">Terms</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Contact</h3>
+            <ul>
+              <li><i class="fas fa-envelope"></i> info@findhouse.com</li>
+              <li><i class="fas fa-phone"></i> +234 800 000 0000</li>
+              <li><i class="fas fa-map-marker-alt"></i> Lagos, Nigeria</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2024 FindHouse. Copyright All rights reserved.</p>
+          <div class="footer-links">
+            <a href="#">Terms</a>
+            <a href="#">Privacy</a>
+            <a href="#">Cookies</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
